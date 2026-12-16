@@ -1049,6 +1049,48 @@
       "sha256": "6a0f0424cea23d0bfcbc552cabfbfb2e1d992da1e8fb7dabb921545ffa3457b4",
       "license": "CC BY-SA 4.0",
       "origin": "Geometric action reconstruction adapted by PLEGA from the FoldingAgent project results; attribution and license: frontend/public/licenses/motion-sources.txt. No photographs or upstream inference prose are redistributed."
+    },
+    {
+      "path": "data/guide/motion-sources/very_easy_origami_fox_head.json",
+      "bytes": 13637,
+      "sha256": "52d358073d07e7aaf388a6377b7a992d9ac43049fd40281f94e34043230c145c",
+      "license": "CC BY-SA 4.0",
+      "origin": "Geometric action reconstruction adapted by PLEGA from the FoldingAgent project results; attribution and license: frontend/public/licenses/motion-sources.txt. No photographs or upstream inference prose are redistributed."
+    },
+    {
+      "path": "data/guide/motion-sources/easy_origami_dog_instructions_for_kids.json",
+      "bytes": 37442,
+      "sha256": "79b81b41d05a0879b15d0782725a2cb6d4e727efb657af21557c0ff4c10a61d1",
+      "license": "CC BY-SA 4.0",
+      "origin": "Geometric action reconstruction adapted by PLEGA from the FoldingAgent project results; attribution and license: frontend/public/licenses/motion-sources.txt. No photographs or upstream inference prose are redistributed."
+    },
+    {
+      "path": "frontend/public/lessons/fox/fox.fold.json",
+      "bytes": 24332,
+      "sha256": "44ebffe2df94077b835ffe561d04d8a6ed14a30e1822c17b0551974255b7b1e6",
+      "license": "CC BY-SA 4.0",
+      "origin": "Geometric action reconstruction adapted by PLEGA from the FoldingAgent project results; attribution and license: frontend/public/licenses/motion-sources.txt. No photographs or upstream inference prose are redistributed."
+    },
+    {
+      "path": "frontend/public/lessons/fox/preview.svg",
+      "bytes": 1266,
+      "sha256": "eb6b548a60be134cb0c82f9d3ad26f78b0aa6782d30bdbe46294389bf324a743",
+      "license": "CC BY-SA 4.0",
+      "origin": "Geometric action reconstruction adapted by PLEGA from the FoldingAgent project results; attribution and license: frontend/public/licenses/motion-sources.txt. No photographs or upstream inference prose are redistributed."
+    },
+    {
+      "path": "frontend/public/lessons/dog/dog.fold.json",
+      "bytes": 29341,
+      "sha256": "2e9dbbc9266cc0448c2da6521f7c7cfc5e1b6913e4a6ef3dc145e3dd246f17a3",
+      "license": "CC BY-SA 4.0",
+      "origin": "Geometric action reconstruction adapted by PLEGA from the FoldingAgent project results; attribution and license: frontend/public/licenses/motion-sources.txt. No photographs or upstream inference prose are redistributed."
+    },
+    {
+      "path": "frontend/public/lessons/dog/preview.svg",
+      "bytes": 4651,
+      "sha256": "6d2c64afc54d86e4cd51680ad16cf4ce6c4b83835ba4b71aa456afe639d9ff48",
+      "license": "CC BY-SA 4.0",
+      "origin": "Geometric action reconstruction adapted by PLEGA from the FoldingAgent project results; attribution and license: frontend/public/licenses/motion-sources.txt. No photographs or upstream inference prose are redistributed."
     }
   ],
   "uiFontProvenance": "frontend/public/fonts/provenance.json"
