@@ -80,6 +80,22 @@
     "preview": "/lessons/rabbit/preview.svg"
   },
   {
+    "id": "walrus",
+    "title": {
+      "en": "Walrus",
+      "es": "Morsa"
+    },
+    "category": "animals",
+    "steps": 12,
+    "movements": 10,
+    "difficulty": "beginner",
+    "url": "/lessons/walrus/walrus.fold.json",
+    "source": "https://maya-moriya.github.io/origami-page/FoldingAgentResults/sequences/easy_origami_walrus_instructions/agent_log.jsonl",
+    "license": "CC-BY-SA-4.0",
+    "sha256": "f1edaa6de756935b50f0b028e51449dd1703cf0ef6228f0d9b8d5aa8b5625e2a",
+    "preview": "/lessons/walrus/preview.svg"
+  },
+  {
     "id": "yacht",
     "title": {
       "en": "Sailing yacht",
@@ -94,6 +110,22 @@
     "license": "CC-BY-SA-4.0",
     "sha256": "304fe46fe8b9717a14bb18e51a7b2ff2522417ff5b12019ab17a647b7fcdcfe9",
     "preview": "/lessons/yacht/preview.svg"
+  },
+  {
+    "id": "rocket",
+    "title": {
+      "en": "Paper rocket",
+      "es": "Cohete de papel"
+    },
+    "category": "transport",
+    "steps": 19,
+    "movements": 17,
+    "difficulty": "beginner",
+    "url": "/lessons/rocket/rocket.fold.json",
+    "source": "https://maya-moriya.github.io/origami-page/FoldingAgentResults/sequences/easy_realistic_origami_rocket/agent_log.jsonl",
+    "license": "CC-BY-SA-4.0",
+    "sha256": "04303e655bd93f057068be6ff46848ddff40914ff24a2a42b961e0302d96ed06",
+    "preview": "/lessons/rocket/preview.svg"
   },
   {
     "id": "heart",
@@ -142,6 +174,22 @@
     "license": "CC-BY-SA-4.0",
     "sha256": "7f532348cdec158fd387f5c9ec2f8da74f7ef92277bb045a094f5fbcc6af6a4e",
     "preview": "/lessons/pig/preview.svg"
+  },
+  {
+    "id": "simple-bird",
+    "title": {
+      "en": "Simple bird",
+      "es": "Pájaro sencillo"
+    },
+    "category": "animals",
+    "steps": 10,
+    "movements": 8,
+    "difficulty": "beginner",
+    "url": "/lessons/simple-bird/simple-bird.fold.json",
+    "source": "https://maya-moriya.github.io/origami-page/FoldingAgentResults/sequences/how_to_make_a_very_simple_origami_bird/agent_log.jsonl",
+    "license": "CC-BY-SA-4.0",
+    "sha256": "1aae143c87a2519cda9d32fb070ca8585e8ca1b5ce83dc855fc3b31d59d6d035",
+    "preview": "/lessons/simple-bird/preview.svg"
   },
   {
     "id": "car",
@@ -254,6 +302,38 @@
     "license": "CC-BY-SA-4.0",
     "sha256": "98daffc661ef0543e96908402f5793b5a746d1535de04c6fede51606b59fc79b",
     "preview": "/lessons/horse/preview.svg"
+  },
+  {
+    "id": "paper-bird",
+    "title": {
+      "en": "Paper bird",
+      "es": "Pájaro de papel"
+    },
+    "category": "animals",
+    "steps": 25,
+    "movements": 23,
+    "difficulty": "beginner",
+    "url": "/lessons/paper-bird/paper-bird.fold.json",
+    "source": "https://maya-moriya.github.io/origami-page/FoldingAgentResults/sequences/origami_paper_bird/agent_log.jsonl",
+    "license": "CC-BY-SA-4.0",
+    "sha256": "d92651824c0905b1e61fbb90549dcdbd5f28f93a847ca99b4e3628fbe9458986",
+    "preview": "/lessons/paper-bird/preview.svg"
+  },
+  {
+    "id": "santa-hat",
+    "title": {
+      "en": "Santa hat",
+      "es": "Gorro de Papá Noel"
+    },
+    "category": "decorations",
+    "steps": 18,
+    "movements": 16,
+    "difficulty": "beginner",
+    "url": "/lessons/santa-hat/santa-hat.fold.json",
+    "source": "https://maya-moriya.github.io/origami-page/FoldingAgentResults/sequences/very_easy_origami_santa_hat_instructions/agent_log.jsonl",
+    "license": "CC-BY-SA-4.0",
+    "sha256": "0b6424afebf505a14fd767689c2759ef48355fd325a4aac807317699e5a50695",
+    "preview": "/lessons/santa-hat/preview.svg"
   },
   {
     "id": "sloth",

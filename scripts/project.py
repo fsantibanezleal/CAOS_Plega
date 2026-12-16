@@ -96,9 +96,17 @@ def build(revision=None, require_clean=False):
 
 def verify_ui():
     release.verify()
+    def browser(env=None):
+        scope = (env or os.environ).get('PLEGA_QA_SCOPE', 'full')
+        if scope == 'guide':
+            run(['node', FRONTEND / 'verify-guide.mjs'], cwd=FRONTEND, env=env)
+        elif scope == 'full':
+            npm('run', 'test:browser', env=env)
+        else:
+            raise RuntimeError('Unknown browser verification scope')
     existing = os.environ.get('PLEGA_QA_URL')
     if existing:
-        npm('run', 'test:browser')
+        browser()
         return
     with socket.socket() as sock:
         try:
@@ -121,7 +129,7 @@ def verify_ui():
                 time.sleep(0.1)
         else:
             raise RuntimeError('Staged preview startup timed out.')
-        npm('run', 'test:browser', env=env)
+        browser(env)
     finally:
         server.terminate()
         try:

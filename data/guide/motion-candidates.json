@@ -1,7 +1,7 @@
 {
   "reviewed": "2026-10-03",
   "candidateCount": 27,
-  "retainedCount": 16,
+  "retainedCount": 21,
   "records": [
     {
       "name": "how-to-make-an-origami-heart",
@@ -14,8 +14,8 @@
       "name": "easy_origami_walrus_instructions",
       "source": "https://maya-moriya.github.io/origami-page/FoldingAgentResults/sequences/easy_origami_walrus_instructions/agent_log.jsonl",
       "sourceSha256": "b4592b89c58b6bbc4c4fbe9fe79b3455468cba24052e03c5ce9bb5bfee11c98f",
-      "status": "excluded",
-      "reason": "Final comparator history not resolved"
+      "status": "exact-replay",
+      "reason": "Recovered open selected attempt; retained history, logged final geometry and pinned simulator replay agree"
     },
     {
       "name": "easy_origami_cat_face",
@@ -70,8 +70,8 @@
       "name": "very_easy_origami_santa_hat_instructions",
       "source": "https://maya-moriya.github.io/origami-page/FoldingAgentResults/sequences/very_easy_origami_santa_hat_instructions/agent_log.jsonl",
       "sourceSha256": "b1bcbc62aef1f4f1a8b032e08d2bf3f55e9b920f3a78a64fd84bcf2f529775b3",
-      "status": "excluded",
-      "reason": "Final comparator history not resolved"
+      "status": "exact-replay",
+      "reason": "Recovered open selected attempt; retained history, logged final geometry and pinned simulator replay agree"
     },
     {
       "name": "how_to_make_an_easy_origami_tulip",
@@ -168,22 +168,22 @@
       "name": "origami_paper_bird",
       "source": "https://maya-moriya.github.io/origami-page/FoldingAgentResults/sequences/origami_paper_bird/agent_log.jsonl",
       "sourceSha256": "badd64f8d91538559615ba5878a445a441e9aa5d8f269c9c9b6092ffd4d640b1",
-      "status": "excluded",
-      "reason": "Final comparator history not resolved"
+      "status": "exact-replay",
+      "reason": "Recovered open selected attempt; retained history, logged final geometry and pinned simulator replay agree"
     },
     {
       "name": "how_to_make_a_very_simple_origami_bird",
       "source": "https://maya-moriya.github.io/origami-page/FoldingAgentResults/sequences/how_to_make_a_very_simple_origami_bird/agent_log.jsonl",
       "sourceSha256": "fec42853d1ca8242dd743461db98a7bbbf486a014b08b2bfa3c713d3eb4f41c3",
-      "status": "excluded",
-      "reason": "Final comparator history not resolved"
+      "status": "exact-replay",
+      "reason": "Recovered open selected attempt; retained history, logged final geometry and pinned simulator replay agree"
     },
     {
       "name": "easy_realistic_origami_rocket",
       "source": "https://maya-moriya.github.io/origami-page/FoldingAgentResults/sequences/easy_realistic_origami_rocket/agent_log.jsonl",
       "sourceSha256": "98ebc2a5660e787c10aca0e196a76afefbebbb89d2d554247227cfd046e94c74",
-      "status": "excluded",
-      "reason": "Final comparator history not resolved"
+      "status": "exact-replay",
+      "reason": "Recovered open selected attempt; retained history, logged final geometry and pinned simulator replay agree"
     },
     {
       "name": "easy_origami_rabbit_head_v1",

@@ -13,8 +13,7 @@ import {
 
 describe("admitted continuous model library", () => {
   it("plays every step through the end and stops single-step playback", async () => {
-    for (const id of ["crane", "heart"]) {
-      const entry = manifest.find((m) => m.id === id)!;
+    for (const entry of manifest) {
       const bytes = readFileSync(
         new URL(`../../public${entry.url}`, import.meta.url),
       );

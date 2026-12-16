@@ -18,6 +18,7 @@ REVISION = 'f6d4fc6aaf4dfa2c82a8b5f7274c198498f4f122'
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--simulator',type=Path,required=True)
+    parser.add_argument('--source-logs',type=Path,help='Verify retained action paths against explicit local hash-bound source logs')
     parser.add_argument('--verify-upstream',action='store_true',help='Explicitly download and hash public logs without persisting them')
     args=parser.parse_args()
     checkout=args.simulator.resolve()
@@ -30,6 +31,15 @@ def main():
     count=0
     for path in sorted((ROOT/'data/guide/motion-sources').glob('*.json')):
         source=json.loads(path.read_bytes())
+        if args.source_logs:
+            sys.path.insert(0,str(ROOT/'data-pipeline'))
+            from motion_history import resolve_actions
+            raw=(args.source_logs/(source['name']+'.jsonl')).read_bytes()
+            if hashlib.sha256(raw).hexdigest()!=source['sourceSha256']:
+                raise SystemExit('Source log hash differs: '+path.name)
+            resolved=resolve_actions([json.loads(line) for line in raw.splitlines()])
+            retained=[{key:action[key] for key in ('function','params')} for action in source['actions']]
+            if resolved!=retained:raise SystemExit('Retained action history differs: '+path.name)
         if args.verify_upstream:
             with urlopen(source['sourceUrl'],timeout=60) as response:
                 digest=hashlib.sha256(response.read()).hexdigest()
