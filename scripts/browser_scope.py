@@ -17,6 +17,9 @@ GUIDE_FILES = {'data/guide/motion-candidates.json', 'data/guide/foldspec/crane-e
                'data-pipeline/build_motion_lessons.py', 'data-pipeline/motion_history.py',
                'scripts/import_motion_history.py', 'scripts/replay_motion_sources.py',
                'scripts/browser_scope.py', 'scripts/project.py', 'frontend/verify-guide.mjs',
+               'frontend/src/vendor/fold-viewer/components.tsx',
+               'frontend/src/vendor/fold-viewer/styles.css',
+               'frontend/src/vendor/fold-viewer/PROVENANCE.md',
                'frontend/src/guide/lesson-manifest.json', 'frontend/public/licenses/motion-sources.txt'}
 
 
