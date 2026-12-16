@@ -48,6 +48,22 @@
     "preview": "/lessons/cat/preview.svg"
   },
   {
+    "id": "dog",
+    "title": {
+      "en": "Dog face",
+      "es": "Cara de perro"
+    },
+    "category": "animals",
+    "steps": 12,
+    "movements": 10,
+    "difficulty": "beginner",
+    "url": "/lessons/dog/dog.fold.json",
+    "source": "https://maya-moriya.github.io/origami-page/FoldingAgentResults/sequences/easy_origami_dog_instructions_for_kids/agent_log.jsonl",
+    "license": "CC-BY-SA-4.0",
+    "sha256": "2e9dbbc9266cc0448c2da6521f7c7cfc5e1b6913e4a6ef3dc145e3dd246f17a3",
+    "preview": "/lessons/dog/preview.svg"
+  },
+  {
     "id": "gift-holder",
     "title": {
       "en": "Gift card holder",
@@ -318,6 +334,22 @@
     "license": "CC-BY-SA-4.0",
     "sha256": "d92651824c0905b1e61fbb90549dcdbd5f28f93a847ca99b4e3628fbe9458986",
     "preview": "/lessons/paper-bird/preview.svg"
+  },
+  {
+    "id": "fox",
+    "title": {
+      "en": "Fox head",
+      "es": "Cabeza de zorro"
+    },
+    "category": "animals",
+    "steps": 13,
+    "movements": 11,
+    "difficulty": "beginner",
+    "url": "/lessons/fox/fox.fold.json",
+    "source": "https://maya-moriya.github.io/origami-page/FoldingAgentResults/sequences/very_easy_origami_fox_head/agent_log.jsonl",
+    "license": "CC-BY-SA-4.0",
+    "sha256": "44ebffe2df94077b835ffe561d04d8a6ed14a30e1822c17b0551974255b7b1e6",
+    "preview": "/lessons/fox/preview.svg"
   },
   {
     "id": "santa-hat",
