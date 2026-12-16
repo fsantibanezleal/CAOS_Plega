@@ -96,6 +96,35 @@ for (const model of manifest) {
 }
 await open(page, "heart");
 await page.locator(".plega-step-list button").nth(2).click();
+const progressControl = page.getByRole("slider", { name: "Step progress" });
+await progressControl.press("Home");
+for (let i = 0; i < 5; i++) await progressControl.press("PageUp");
+assert.equal(Number(await progressControl.inputValue()), 0.5);
+await page.locator(".fold-viewport canvas").evaluate((canvas) => {
+  const extension = canvas
+    .getContext("webgl2")
+    .getExtension("WEBGL_lose_context");
+  assertExtension(extension);
+  function assertExtension(value) {
+    if (!value)
+      throw new Error("Context-loss test requires WEBGL_lose_context");
+  }
+  window.__plegaRestoreContext = () => extension.restoreContext();
+  extension.loseContext();
+});
+await page.getByRole("region", { name: "Text instruction" }).waitFor();
+assert.equal(await page.locator(".fold-viewport canvas").isVisible(), false);
+assert.equal(Number(await progressControl.inputValue()), 0.5);
+await page
+  .getByRole("button", { name: "Play animation", exact: true })
+  .waitFor();
+await page.evaluate(() => window.__plegaRestoreContext());
+await page
+  .getByRole("region", { name: "Text instruction" })
+  .waitFor({ state: "hidden" });
+await page.locator(".fold-viewport canvas").waitFor({ state: "visible" });
+assert.equal(Number(await progressControl.inputValue()), 0.5);
+console.log("Interrupted context preserved the step and recovered rendering");
 const title = await page.locator(".plega-step-list button.active").innerText();
 await page.getByRole("button", { name: "Play this step" }).click();
 await page.waitForTimeout(2300);

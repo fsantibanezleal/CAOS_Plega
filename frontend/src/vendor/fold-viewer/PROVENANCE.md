@@ -9,3 +9,4 @@
 The authored crane geometry and instructions are separate Fold Spec assets with their own pinned source and MIT license. The PLEGA release checks verify the exact public lesson bytes before deployment.
 
 - Local playback improvements: retain geometry/material buffers while the mesh is unchanged; preserve authored camera span on resize/zoom; support two-pointer pinch zoom and interpolate conservative layer offsets. These are rendering changes, not physical collision simulation.
+- Context recovery: pause without resetting the current step/progress, expose localized instructions when the graphics context is lost, and redraw the retained pose after restoration. Hidden canvases remain visually hidden during fallback.

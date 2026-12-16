@@ -22,7 +22,9 @@ class BrowserScopeTests(unittest.TestCase):
                      'scripts/release.py', 'frontend/verify-workshop.mjs']:
             self.assertTrue(scope.protected(path), path)
         for path in ['frontend/public/lessons/walrus/walrus.fold.json',
-                     'data/guide/motion-sources/walrus.json', 'frontend/src/guide/lesson-manifest.json']:
+                     'data/guide/motion-sources/walrus.json', 'frontend/src/guide/lesson-manifest.json',
+                     'frontend/src/vendor/fold-viewer/components.tsx',
+                     'frontend/src/vendor/fold-viewer/styles.css']:
             self.assertFalse(scope.protected(path), path)
 
 
