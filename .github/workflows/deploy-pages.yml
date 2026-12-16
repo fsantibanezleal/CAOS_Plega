@@ -64,9 +64,13 @@ jobs:
       - name: Install the locked browser
         working-directory: frontend
         run: npm exec --no -- playwright install --with-deps chromium
+      - name: Select required browser acceptance scope
+        id: browser-scope
+        run: python scripts/browser_scope.py | tee -a "$GITHUB_OUTPUT"
       - name: Exercise the exact staged application
         env:
           PLEGA_QA_OUTPUT: ${{ runner.temp }}/plega-browser
+          PLEGA_QA_SCOPE: ${{ steps.browser-scope.outputs.scope }}
         run: .venv/bin/python scripts/project.py verify-ui
       - name: Verify artifact remains unchanged after browser tests
         run: .venv/bin/python scripts/release.py verify

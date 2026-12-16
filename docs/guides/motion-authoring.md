@@ -43,6 +43,21 @@ and exercise every step and the completed shape. Do not count a diagram, an
 isolated fold, an incomplete action history or a recolored model as a new lesson.
 
 The current 27-candidate research source is bounded. Sixteen histories passed
-the initial exact replay. The remaining histories need rollback resolution or
-endpoint correction; they are excluded from the runtime manifest. The target of
+the initial exact replay. Five more now pass after recovering an open selected
+attempt. Six remain excluded for unresolved histories or geometry. The target of
 at least a thousand distinct complete lessons remains an open authoring task.
+
+To reconstruct a reviewed, hash-bound local log without retaining its prose:
+
+```powershell
+python -B scripts/import_motion_history.py --log <local-source-log> --name <reviewed-name> --simulator <pinned-checkout> --output <new-normalized-json>
+```
+
+Use an isolated optional authoring environment with `requirements-authoring.txt`.
+Keep raw logs and scratch output in the configured external temporary directory.
+The importer checks the source hash, resolves checkpoint/attempt selection,
+replays only the retained action path and compares its final geometry to the
+logged checkpoint. Existing outputs are never overwritten. Missing histories,
+missing final geometry and endpoint mismatches fail rather than becoming lessons.
+For an explicit full provenance check, pass `--source-logs <local-log-directory>`
+to `scripts/replay_motion_sources.py`; default builds still use no raw logs.
