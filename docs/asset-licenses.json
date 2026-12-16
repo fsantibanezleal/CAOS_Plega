@@ -944,6 +944,111 @@
       "sha256": "a90ffc25fbbe6e9c4b48a2c128983b68ec7bed4e60ce20d5b6c5ffe499e33b2a",
       "license": "MIT",
       "origin": "PLEGA Spanish translation of the pinned MIT Fold Spec crane instructions."
+    },
+    {
+      "path": "data/guide/motion-sources/easy_origami_walrus_instructions.json",
+      "bytes": 32428,
+      "sha256": "dbed6f9d49830ffbf94c977d64198648d5d82d4e89af8f11d2da5f7c40f0b473",
+      "license": "CC BY-SA 4.0",
+      "origin": "Geometric action reconstruction adapted by PLEGA from the FoldingAgent project results; attribution and license: frontend/public/licenses/motion-sources.txt. No photographs or upstream inference prose are redistributed."
+    },
+    {
+      "path": "data/guide/motion-sources/easy_realistic_origami_rocket.json",
+      "bytes": 38976,
+      "sha256": "44692f09c71510704d38d28f07f434bd4c818803245388e187bae60ded983a75",
+      "license": "CC BY-SA 4.0",
+      "origin": "Geometric action reconstruction adapted by PLEGA from the FoldingAgent project results; attribution and license: frontend/public/licenses/motion-sources.txt. No photographs or upstream inference prose are redistributed."
+    },
+    {
+      "path": "data/guide/motion-sources/how_to_make_a_very_simple_origami_bird.json",
+      "bytes": 18841,
+      "sha256": "3d034d9ce92a09666773770d952f468f26746dfcc5dc1ee474af0be49a50b91c",
+      "license": "CC BY-SA 4.0",
+      "origin": "Geometric action reconstruction adapted by PLEGA from the FoldingAgent project results; attribution and license: frontend/public/licenses/motion-sources.txt. No photographs or upstream inference prose are redistributed."
+    },
+    {
+      "path": "data/guide/motion-sources/origami_paper_bird.json",
+      "bytes": 46398,
+      "sha256": "90f75212bde2f46c14169662fd0946e15273ffded593f5c4d6f3605917656738",
+      "license": "CC BY-SA 4.0",
+      "origin": "Geometric action reconstruction adapted by PLEGA from the FoldingAgent project results; attribution and license: frontend/public/licenses/motion-sources.txt. No photographs or upstream inference prose are redistributed."
+    },
+    {
+      "path": "data/guide/motion-sources/very_easy_origami_santa_hat_instructions.json",
+      "bytes": 81194,
+      "sha256": "ccecc49373e47e35a84fb98c7b933c8a18d0d6453c178da2eaa66fd7592ea2de",
+      "license": "CC BY-SA 4.0",
+      "origin": "Geometric action reconstruction adapted by PLEGA from the FoldingAgent project results; attribution and license: frontend/public/licenses/motion-sources.txt. No photographs or upstream inference prose are redistributed."
+    },
+    {
+      "path": "frontend/public/lessons/paper-bird/paper-bird.fold.json",
+      "bytes": 69269,
+      "sha256": "d92651824c0905b1e61fbb90549dcdbd5f28f93a847ca99b4e3628fbe9458986",
+      "license": "CC BY-SA 4.0",
+      "origin": "Geometric action reconstruction adapted by PLEGA from the FoldingAgent project results; attribution and license: frontend/public/licenses/motion-sources.txt. No photographs or upstream inference prose are redistributed."
+    },
+    {
+      "path": "frontend/public/lessons/rocket/rocket.fold.json",
+      "bytes": 50193,
+      "sha256": "04303e655bd93f057068be6ff46848ddff40914ff24a2a42b961e0302d96ed06",
+      "license": "CC BY-SA 4.0",
+      "origin": "Geometric action reconstruction adapted by PLEGA from the FoldingAgent project results; attribution and license: frontend/public/licenses/motion-sources.txt. No photographs or upstream inference prose are redistributed."
+    },
+    {
+      "path": "frontend/public/lessons/santa-hat/santa-hat.fold.json",
+      "bytes": 65132,
+      "sha256": "0b6424afebf505a14fd767689c2759ef48355fd325a4aac807317699e5a50695",
+      "license": "CC BY-SA 4.0",
+      "origin": "Geometric action reconstruction adapted by PLEGA from the FoldingAgent project results; attribution and license: frontend/public/licenses/motion-sources.txt. No photographs or upstream inference prose are redistributed."
+    },
+    {
+      "path": "frontend/public/lessons/simple-bird/simple-bird.fold.json",
+      "bytes": 20380,
+      "sha256": "1aae143c87a2519cda9d32fb070ca8585e8ca1b5ce83dc855fc3b31d59d6d035",
+      "license": "CC BY-SA 4.0",
+      "origin": "Geometric action reconstruction adapted by PLEGA from the FoldingAgent project results; attribution and license: frontend/public/licenses/motion-sources.txt. No photographs or upstream inference prose are redistributed."
+    },
+    {
+      "path": "frontend/public/lessons/walrus/walrus.fold.json",
+      "bytes": 31466,
+      "sha256": "f1edaa6de756935b50f0b028e51449dd1703cf0ef6228f0d9b8d5aa8b5625e2a",
+      "license": "CC BY-SA 4.0",
+      "origin": "Geometric action reconstruction adapted by PLEGA from the FoldingAgent project results; attribution and license: frontend/public/licenses/motion-sources.txt. No photographs or upstream inference prose are redistributed."
+    },
+    {
+      "path": "frontend/public/lessons/paper-bird/preview.svg",
+      "bytes": 3111,
+      "sha256": "6ee5eb12390e262b5b73298028c0f4a95271a877ad448394ab8e246857a1168f",
+      "license": "CC BY-SA 4.0",
+      "origin": "Geometric action reconstruction adapted by PLEGA from the FoldingAgent project results; attribution and license: frontend/public/licenses/motion-sources.txt. No photographs or upstream inference prose are redistributed."
+    },
+    {
+      "path": "frontend/public/lessons/rocket/preview.svg",
+      "bytes": 3419,
+      "sha256": "ea6d1681d43e77e1e276353f26a886a0d0af4b3e116bfc0c88ed95fe40b639e9",
+      "license": "CC BY-SA 4.0",
+      "origin": "Geometric action reconstruction adapted by PLEGA from the FoldingAgent project results; attribution and license: frontend/public/licenses/motion-sources.txt. No photographs or upstream inference prose are redistributed."
+    },
+    {
+      "path": "frontend/public/lessons/santa-hat/preview.svg",
+      "bytes": 8596,
+      "sha256": "789386c7b6c890612cbf8e70b795ffb632bc78b3df6076f0ff0aef3743350a90",
+      "license": "CC BY-SA 4.0",
+      "origin": "Geometric action reconstruction adapted by PLEGA from the FoldingAgent project results; attribution and license: frontend/public/licenses/motion-sources.txt. No photographs or upstream inference prose are redistributed."
+    },
+    {
+      "path": "frontend/public/lessons/simple-bird/preview.svg",
+      "bytes": 2375,
+      "sha256": "fed6292b1766279325c18236e93dd98572020cf2e9fdf7fa275ba3f185b5bd27",
+      "license": "CC BY-SA 4.0",
+      "origin": "Geometric action reconstruction adapted by PLEGA from the FoldingAgent project results; attribution and license: frontend/public/licenses/motion-sources.txt. No photographs or upstream inference prose are redistributed."
+    },
+    {
+      "path": "frontend/public/lessons/walrus/preview.svg",
+      "bytes": 5301,
+      "sha256": "6a0f0424cea23d0bfcbc552cabfbfb2e1d992da1e8fb7dabb921545ffa3457b4",
+      "license": "CC BY-SA 4.0",
+      "origin": "Geometric action reconstruction adapted by PLEGA from the FoldingAgent project results; attribution and license: frontend/public/licenses/motion-sources.txt. No photographs or upstream inference prose are redistributed."
     }
   ],
   "uiFontProvenance": "frontend/public/fonts/provenance.json"
