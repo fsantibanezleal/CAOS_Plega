@@ -19,6 +19,8 @@ MANIFEST = ROOT / 'frontend/src/guide/lesson-manifest.json'
 SCALE = 150
 TOLERANCE = 0.002  # mm; normalized upstream endpoints are rounded to six decimals
 MODELS = {
+    'very_easy_origami_fox_head': ('fox', 'Fox head', 'Cabeza de zorro', 'animals'),
+    'easy_origami_dog_instructions_for_kids': ('dog', 'Dog face', 'Cara de perro', 'animals'),
     'easy_origami_walrus_instructions': ('walrus', 'Walrus', 'Morsa', 'animals'),
     'very_easy_origami_santa_hat_instructions': ('santa-hat', 'Santa hat', 'Gorro de Papá Noel', 'decorations'),
     'origami_paper_bird': ('paper-bird', 'Paper bird', 'Pájaro de papel', 'animals'),

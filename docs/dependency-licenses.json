@@ -1,6 +1,6 @@
 {
   "schema": "plega-dependency-licenses/v1",
-  "lockfileSha256": "39f50dcad45bef6cdc5a00c5ec40532bad91d1d1dc7c03e310de1e2e9f1781b4",
+  "lockfileSha256": "615698849c0a72199a2ba7f3fc71fe5e54ed663292e4c13e3dd0be891781a40c",
   "basis": "Exact npm lockfile declarations; bundled Fontkit component notices are additionally retained in THIRD_PARTY_NOTICES.md.",
   "packages": [
     {

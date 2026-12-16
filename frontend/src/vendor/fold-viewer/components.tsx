@@ -83,6 +83,7 @@ export function FoldViewport({
     canRenderAnimation,
     diagnostic,
     locale,
+    pause,
   } = useFoldViewer();
   const canvas = useRef<HTMLCanvasElement>(null);
   const renderer = useRef<FoldThreeRenderer | null>(null);
@@ -108,21 +109,33 @@ export function FoldViewport({
       !canRenderAnimation
     )
       return;
+    const element = canvas.current;
+    const lost = (event: Event) => {
+      event.preventDefault();
+      pause();
+      setWebglError(true);
+    };
+    const restored = () => setWebglError(false);
+    element.addEventListener('webglcontextlost', lost);
+    element.addEventListener('webglcontextrestored', restored);
     try {
-      renderer.current = new FoldThreeRenderer(canvas.current);
+      renderer.current = new FoldThreeRenderer(element);
+      setWebglError(false);
     } catch {
       setWebglError(true);
     }
     return () => {
+      element.removeEventListener('webglcontextlost', lost);
+      element.removeEventListener('webglcontextrestored', restored);
       renderer.current?.dispose();
       renderer.current = null;
     };
-  }, [document, status, viewMode, canRenderAnimation]);
+  }, [document, status, viewMode, canRenderAnimation, pause]);
 
   useEffect(() => {
-    if (document)
+    if (document && !webglError)
       renderer.current?.update(document, stepIndex, progress, preferences);
-  }, [document, stepIndex, progress, preferences]);
+  }, [document, stepIndex, progress, preferences, webglError]);
 
   const fallback = viewMode === 'text' || !canRenderAnimation || webglError;
   return (
@@ -145,7 +158,7 @@ export function FoldViewport({
           role="region"
           aria-label={tr(locale,"Text instruction","Instrucción de texto")}
         >
-          <span className="fold-eyebrow">Text view</span>
+          <span className="fold-eyebrow">{tr(locale, 'Text view', 'Vista de texto')}</span>
           <h3>
             {localize(step?.title, locale, document?.defaultLocale ?? 'en')}
           </h3>
@@ -161,7 +174,7 @@ export function FoldViewport({
           {(webglError || diagnostic) && (
             <p className="fold-diagnostic">
               {webglError
-                ? 'WebGL is unavailable. The instruction remains available as text.'
+                ? tr(locale, 'The 3D view is unavailable. Your step is saved and the instructions remain available.', 'La vista 3D no está disponible. Tu paso se conserva y puedes seguir leyendo las instrucciones.')
                 : diagnostic}
             </p>
           )}

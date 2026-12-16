@@ -1,7 +1,7 @@
 {
   "reviewed": "2026-10-03",
   "candidateCount": 27,
-  "retainedCount": 21,
+  "retainedCount": 23,
   "records": [
     {
       "name": "how-to-make-an-origami-heart",
@@ -36,7 +36,7 @@
       "source": "https://maya-moriya.github.io/origami-page/FoldingAgentResults/sequences/how_to_fold_an_easy_origami_snake/agent_log.jsonl",
       "sourceSha256": "eaca6ebf95b687b7db0cad259d89412157eb79dbc530cce59d627ba83bb3bad8",
       "status": "excluded",
-      "reason": "Replay differs from recorded endpoint"
+      "reason": "Corrected retained history matches final checkpoint, but action 37 fails the material-area admission check; not published"
     },
     {
       "name": "easy_origami_gift_card_holder_instructions",
@@ -56,8 +56,8 @@
       "name": "very_easy_origami_fox_head",
       "source": "https://maya-moriya.github.io/origami-page/FoldingAgentResults/sequences/very_easy_origami_fox_head/agent_log.jsonl",
       "sourceSha256": "30a04aabc0a6295a9cbaa56be70e24e19f0c2d8b852fdb8eef7ce0687fba429f",
-      "status": "excluded",
-      "reason": "Final action history references an unavailable vertex"
+      "status": "exact-replay",
+      "reason": "Corrected retained history agrees with the logged final checkpoint and pinned simulator; compiler endpoint, material-area and rigid-face checks pass"
     },
     {
       "name": "how_to_make_an_origami_cup",
@@ -133,8 +133,8 @@
       "name": "easy_origami_dog_instructions_for_kids",
       "source": "https://maya-moriya.github.io/origami-page/FoldingAgentResults/sequences/easy_origami_dog_instructions_for_kids/agent_log.jsonl",
       "sourceSha256": "861a2d917c30aa705982b46c230b76eae74186d66d6c4d596070ad7eaf2a6903",
-      "status": "excluded",
-      "reason": "Replay differs from recorded endpoint"
+      "status": "exact-replay",
+      "reason": "Corrected retained history agrees with the logged final checkpoint and pinned simulator; compiler endpoint, material-area and rigid-face checks pass"
     },
     {
       "name": "how_to_make_an_easy_origami_sunflower",

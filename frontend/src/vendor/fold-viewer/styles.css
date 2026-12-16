@@ -58,6 +58,9 @@
 .fold-viewport canvas:active {
   cursor: grabbing;
 }
+.fold-viewport canvas[hidden] {
+  display: none;
+}
 .fold-viewport canvas:focus-visible {
   outline: 3px solid var(--fold-accent);
   outline-offset: -4px;
