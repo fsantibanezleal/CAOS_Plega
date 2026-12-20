@@ -1,7 +1,7 @@
 {
   "reviewed": "2026-10-03",
   "candidateCount": 27,
-  "retainedCount": 23,
+  "retainedCount": 24,
   "records": [
     {
       "name": "how-to-make-an-origami-heart",
@@ -35,8 +35,8 @@
       "name": "how_to_fold_an_easy_origami_snake",
       "source": "https://maya-moriya.github.io/origami-page/FoldingAgentResults/sequences/how_to_fold_an_easy_origami_snake/agent_log.jsonl",
       "sourceSha256": "eaca6ebf95b687b7db0cad259d89412157eb79dbc530cce59d627ba83bb3bad8",
-      "status": "excluded",
-      "reason": "Corrected retained history matches final checkpoint, but action 37 fails the material-area admission check; not published"
+      "status": "exact-replay",
+      "reason": "Explicit float64 serialization preserves material area; retained history, pinned replay, final logged checkpoint and unchanged compiler checks agree"
     },
     {
       "name": "easy_origami_gift_card_holder_instructions",

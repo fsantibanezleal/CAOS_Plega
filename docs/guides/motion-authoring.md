@@ -42,9 +42,10 @@ compiler's curated model table, regenerate, update the asset license inventory
 and exercise every step and the completed shape. Do not count a diagram, an
 isolated fold, an incomplete action history or a recolored model as a new lesson.
 
-The current 27-candidate research source is bounded. Sixteen histories passed
-the initial exact replay. Five more now pass after recovering an open selected
-attempt. Six remain excluded for unresolved histories or geometry. The target of
+The current 27-candidate research source is bounded. Twenty-four trajectories
+pass independent replay and compiler admission; three remain excluded for
+unresolved histories or geometry. The preserved crane is a separate MIT lesson.
+The target of
 at least a thousand distinct complete lessons remains an open authoring task.
 
 To reconstruct a reviewed, hash-bound local log without retaining its prose:
@@ -59,5 +60,15 @@ The importer checks the source hash, resolves checkpoint/attempt selection,
 replays only the retained action path and compares its final geometry to the
 logged checkpoint. Existing outputs are never overwritten. Missing histories,
 missing final geometry and endpoint mismatches fail rather than becoming lessons.
+
+The optional `--coordinate-precision float64` profile retains the simulator's
+public vertex coordinates instead of rebuilding from rounded six-decimal exports.
+It is used by snake, whose repeated rounded serialization otherwise accumulates
+paper-area error. It does not modify simulator mathematics or relax admission
+tolerances. Sanitized sources declare `coordinatePrecision: "float64"`; their
+runtime lesson provenance retains that declaration. Independent replay honors it.
+Missing declarations retain the original `recorded` behavior and bytes; unknown
+profiles and invalid full-precision coordinates fail. Logged final checkpoints
+remain authoritative within the existing1e-5 normalized-coordinate tolerance.
 For an explicit full provenance check, pass `--source-logs <local-log-directory>`
 to `scripts/replay_motion_sources.py`; default builds still use no raw logs.

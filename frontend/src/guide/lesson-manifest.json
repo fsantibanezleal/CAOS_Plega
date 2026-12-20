@@ -160,6 +160,22 @@
     "preview": "/lessons/heart/preview.svg"
   },
   {
+    "id": "snake",
+    "title": {
+      "en": "Paper snake",
+      "es": "Serpiente de papel"
+    },
+    "category": "animals",
+    "steps": 35,
+    "movements": 33,
+    "difficulty": "beginner",
+    "url": "/lessons/snake/snake.fold.json",
+    "source": "https://maya-moriya.github.io/origami-page/FoldingAgentResults/sequences/how_to_fold_an_easy_origami_snake/agent_log.jsonl",
+    "license": "CC-BY-SA-4.0",
+    "sha256": "d981cbd55e03326e204de5d9a1e5ca14b5441816430e5b8e2052d27aecd23221",
+    "preview": "/lessons/snake/preview.svg"
+  },
+  {
     "id": "shield",
     "title": {
       "en": "Medieval shield",

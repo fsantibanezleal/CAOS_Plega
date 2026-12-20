@@ -41,7 +41,8 @@ class MotionLessonTests(unittest.TestCase):
         allowed={'name','sourceUrl','sourceSha256','license','actions','endpointError'}
         for path in motion.SOURCE.glob('*.json'):
             source=json.loads(path.read_bytes())
-            self.assertEqual(set(source),allowed)
+            self.assertTrue(set(source) in (allowed, allowed | {'coordinatePrecision'}))
+            self.assertIn(source.get('coordinatePrecision', 'recorded'), ('recorded', 'float64'))
             self.assertRegex(source['sourceSha256'],r'^[a-f0-9]{64}$')
             for action in source['actions']:
                 self.assertEqual(set(action),{'function','params','before','after','moving','uv'})

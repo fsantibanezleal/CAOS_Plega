@@ -19,6 +19,7 @@ MANIFEST = ROOT / 'frontend/src/guide/lesson-manifest.json'
 SCALE = 150
 TOLERANCE = 0.002  # mm; normalized upstream endpoints are rounded to six decimals
 MODELS = {
+    'how_to_fold_an_easy_origami_snake': ('snake', 'Paper snake', 'Serpiente de papel', 'animals'),
     'very_easy_origami_fox_head': ('fox', 'Fox head', 'Cabeza de zorro', 'animals'),
     'easy_origami_dog_instructions_for_kids': ('dog', 'Dog face', 'Cara de perro', 'animals'),
     'easy_origami_walrus_instructions': ('walrus', 'Walrus', 'Morsa', 'animals'),
@@ -143,6 +144,8 @@ def instruction(action, axis, moving, positions):
 
 
 def compile_model(source):
+    if source.get('coordinatePrecision', 'recorded') not in ('recorded', 'float64'):
+        raise ValueError('Unknown coordinate precision profile')
     identity, en, es, category = MODELS[source['name']]
     meshes, operations, steps, annotations, evidence = [], [], [], [], []
     previous_fold = None
@@ -245,6 +248,8 @@ def compile_model(source):
                 'accessibility':{},'instructions':{'steps':steps},'geometry':{'status':'complete','meshes':meshes,'operations':operations},
                 'assets':[],'narration':[],'history':[],'extensions':[],
                 'plega':{'illustrations':annotations,'sourceSha256':source['sourceSha256'],'sourceLicense':'CC-BY-SA-4.0','evidence':evidence}}
+    if 'coordinatePrecision' in source:
+        document['plega']['coordinatePrecision'] = source['coordinatePrecision']
     return document, {'id':identity,'title':{'en':en,'es':es},'category':category,'steps':len(steps),'movements':len(operations),
                       'difficulty':'beginner','url':f'/lessons/{identity}/{identity}.fold.json','source':source['sourceUrl'],'license':'CC-BY-SA-4.0'}
 
