@@ -1091,6 +1091,27 @@
       "sha256": "6d2c64afc54d86e4cd51680ad16cf4ce6c4b83835ba4b71aa456afe639d9ff48",
       "license": "CC BY-SA 4.0",
       "origin": "Geometric action reconstruction adapted by PLEGA from the FoldingAgent project results; attribution and license: frontend/public/licenses/motion-sources.txt. No photographs or upstream inference prose are redistributed."
+    },
+    {
+      "path": "data/guide/motion-sources/how_to_fold_an_easy_origami_snake.json",
+      "bytes": 202300,
+      "sha256": "f7eeb84942cb9f294d66811640469a070f9f83ea7114d1190dfcd7b5015f342d",
+      "license": "CC BY-SA 4.0",
+      "origin": "Geometric action reconstruction adapted by PLEGA from the FoldingAgent project results; attribution and license: frontend/public/licenses/motion-sources.txt. No photographs or upstream inference prose are redistributed."
+    },
+    {
+      "path": "frontend/public/lessons/snake/snake.fold.json",
+      "bytes": 146267,
+      "sha256": "d981cbd55e03326e204de5d9a1e5ca14b5441816430e5b8e2052d27aecd23221",
+      "license": "CC BY-SA 4.0",
+      "origin": "Geometric action reconstruction adapted by PLEGA from the FoldingAgent project results; attribution and license: frontend/public/licenses/motion-sources.txt. No photographs or upstream inference prose are redistributed."
+    },
+    {
+      "path": "frontend/public/lessons/snake/preview.svg",
+      "bytes": 11438,
+      "sha256": "dd3b4cc76bc8196f62f6b7971c18755db223586c519059c8242c6b838aee3f10",
+      "license": "CC BY-SA 4.0",
+      "origin": "Geometric action reconstruction adapted by PLEGA from the FoldingAgent project results; attribution and license: frontend/public/licenses/motion-sources.txt. No photographs or upstream inference prose are redistributed."
     }
   ],
   "uiFontProvenance": "frontend/public/fonts/provenance.json"

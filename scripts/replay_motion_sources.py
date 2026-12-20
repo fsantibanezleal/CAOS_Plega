@@ -12,6 +12,8 @@ import sys
 from urllib.request import urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'data-pipeline'))
+from motion_geometry import export_state
 REVISION = 'f6d4fc6aaf4dfa2c82a8b5f7274c198498f4f122'
 
 
@@ -31,6 +33,7 @@ def main():
     count=0
     for path in sorted((ROOT/'data/guide/motion-sources').glob('*.json')):
         source=json.loads(path.read_bytes())
+        profile=source.get('coordinatePrecision', 'recorded')
         if args.source_logs:
             sys.path.insert(0,str(ROOT/'data-pipeline'))
             from motion_history import resolve_actions
@@ -46,7 +49,7 @@ def main():
             if digest!=source['sourceSha256']:raise SystemExit('Upstream content changed: '+source['name'])
         sim=Origami();history=[]
         for action in source['actions']:
-            before=json.loads(json.dumps(sim.export()))
+            before=export_state(sim, profile)
             if before!=action['before']:raise SystemExit('Source state mismatch: '+path.name)
             p=action['params'];kind=action['function'];moving=[]
             if kind=='fold':moving=list(sim.fold(tuple(p['edge']),int(p['direction'])))
@@ -57,7 +60,7 @@ def main():
             elif kind=='flip':sim.flip(p['axis'])
             elif kind=='add_vertex':sim.add_vertex(tuple(p['edge']),float(p['position']))
             else:raise SystemExit('Unsupported source action')
-            after=json.loads(json.dumps(sim.export()))
+            after=export_state(sim, profile)
             if after!=action['after'] or set(moving)!=set(action['moving']):raise SystemExit('Replay mismatch: '+path.name)
             history.append(action);sim=Origami(after)
         count+=1;print('Exact replay:',source['name'],len(history),'actions')
