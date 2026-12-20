@@ -94,6 +94,39 @@ for (const model of manifest) {
   }
   console.log("Checked all steps:", model.id, model.steps);
 }
+await open(page, "snake");
+const snakeLesson = await (
+  await page.request.get(new URL("lessons/snake/snake.fold.json", base).href)
+).json();
+const snakeFold = snakeLesson.instructions.steps.findIndex(
+  (step) => step.kind === "fold",
+);
+await page.locator(".plega-step-list button").nth(snakeFold).click();
+const snakeProgress = page.getByRole("slider", { name: "Step progress" });
+await snakeProgress.press("Home");
+const snakeBefore = await page.locator(".fold-viewport canvas").screenshot();
+for (let i = 0; i < 5; i++) await snakeProgress.press("PageUp");
+assert.equal(Number(await snakeProgress.inputValue()), 0.5);
+assert.notDeepEqual(
+  snakeBefore,
+  await page.locator(".fold-viewport canvas").screenshot(),
+);
+await page.getByLabel("Playback speed").selectOption("2");
+await page.getByRole("button", { name: "Play from start to finish" }).click();
+await page
+  .locator(".plega-step-list button")
+  .last()
+  .and(page.locator(".active"))
+  .waitFor({ timeout: 100000 });
+await page.getByRole("button", { name: "EN", exact: true }).click();
+await page.getByRole("heading", { name: /Modelo terminado/ }).waitFor();
+await page.getByRole("button", { name: "Cambiar tema de color" }).click();
+await page.screenshot({ path: path.join(output, "snake-spanish-dark.png") });
+await page.getByRole("button", { name: "ES", exact: true }).click();
+await page.getByRole("button", { name: "Change color theme" }).click();
+console.log(
+  "Snake visible folding and complete sequence passed in both languages/themes",
+);
 await open(page, "heart");
 await page.locator(".plega-step-list button").nth(2).click();
 const progressControl = page.getByRole("slider", { name: "Step progress" });

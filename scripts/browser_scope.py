@@ -15,6 +15,7 @@ GUIDE_PREFIXES = ('frontend/public/lessons/', 'data/guide/motion-sources/',
                   'scripts/tests/', 'frontend/src/test/')
 GUIDE_FILES = {'data/guide/motion-candidates.json', 'data/guide/foldspec/crane-es.json',
                'data-pipeline/build_motion_lessons.py', 'data-pipeline/motion_history.py',
+               'data-pipeline/motion_geometry.py',
                'scripts/import_motion_history.py', 'scripts/replay_motion_sources.py',
                'scripts/browser_scope.py', 'scripts/project.py', 'frontend/verify-guide.mjs',
                'frontend/src/vendor/fold-viewer/components.tsx',
