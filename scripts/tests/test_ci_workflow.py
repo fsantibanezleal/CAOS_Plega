@@ -31,7 +31,7 @@ class WorkflowTests(unittest.TestCase):
                         'playwright install --with-deps chromium']:
             self.assertIn(command, text)
         self.assertIn("hashFiles('frontend/package-lock.json')", text)
-        self.assertIn('cache: pip', text)
+        self.assertNotIn('cache: pip', text)  # Standard-library-only Python has no cache to save.
         self.assertNotIn('ubuntu-latest', text.split('\n  deploy:\n')[0])
 
     def test_no_duplicate_python_suite_or_prebuild_verification(self):

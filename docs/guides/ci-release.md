@@ -18,4 +18,6 @@ queues deployments rather than interrupting an active publisher. Ubuntu24.04 is
 pinned for the locked Playwright version; the moving ubuntu-latest26.04 image
 previously failed browser installation. Browser payloads are cached by OS, CPU
 architecture and lockfile hash. Fresh-runner OS dependency installation still runs
-on cache hits. Pip/npm download caches do not replace clean locked installation.
+on cache hits. Npm's download cache does not replace clean locked installation.
+Python currently uses only the standard library, so it has no pip cache: enabling
+setup-python pip caching fails during post-job save when that directory is absent.
