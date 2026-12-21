@@ -11,7 +11,8 @@ class WorkflowTests(unittest.TestCase):
         self.assertIn('branches: [main]', text)
         self.assertNotIn('pull_request:', text)
         self.assertIn('workflow_dispatch:', text)
-        for path in ['frontend/**', 'data/**', 'scripts/**', 'VERSION', 'docs/asset-licenses.json']:
+        for path in ['frontend/**', 'data/**', 'scripts/**', 'VERSION', 'docs/asset-licenses.json',
+                     '.gitattributes', '.gitignore', '.npmrc', 'pyproject.toml', '.github/workflows/**']:
             self.assertIn("- '" + path + "'", text)
 
     def test_checks_cancel_but_publication_queues(self):
