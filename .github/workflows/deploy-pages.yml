@@ -11,9 +11,13 @@ on:
       - 'tests/**'
       - 'requirements*.txt'
       - 'VERSION'
+      - '.gitattributes'
+      - '.gitignore'
+      - '.npmrc'
+      - 'pyproject.toml'
       - 'docs/asset-licenses.json'
       - 'docs/dependency-licenses.json'
-      - '.github/workflows/deploy-pages.yml'
+      - '.github/workflows/**'
   workflow_dispatch:
     inputs:
       revision:
